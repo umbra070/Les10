@@ -19,7 +19,7 @@ public class Main {
 
     //Ex1 method
     public static void checkLeapYear(int year) {
-        if ((((year - 1584) % 4 == 0 || (year - 1584) % 400 == 0) && ((year - 1584) % 100 != 0) && year > 1584)) {
+        if ((year > 1584 && (year % 100 != 0) && (year % 4 == 0 || (year % 400 == 0)))) {
             System.out.println(String.format("%d год - високосный год", year));
         } else {
             System.out.println(String.format("%d год - не високосный год", year));
